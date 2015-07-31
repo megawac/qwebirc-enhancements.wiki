@@ -14,3 +14,5 @@ server {
     }
 }
 ```
+
+And then set `base_url` and `static_url` in app config to `mysite.com/irc`
